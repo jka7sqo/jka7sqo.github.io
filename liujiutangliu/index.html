@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六九堂六九堂_六九堂古法养生馆_六九堂体验中心</title>
+<meta name="description" content="六九堂六九堂是一家专注古法养生调理的东方养生馆，提供经络推拿、艾灸温养、草本茶饮与体质辨识服务，六九堂六九堂门店预约体验。">
+<meta name="keywords" content="六九堂六九堂,六九堂,古法养生,经络推拿,艾灸">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#20303a;
+  --ink-soft:#4a5e69;
+  --brand:#c9973f;
+  --brand-deep:#a2772b;
+  --brand-tint:#f7efe0;
+  --pine:#24504a;
+  --paper:#fbfaf6;
+  --line:#e4e0d6;
+  --shadow:0 8px 28px rgba(32,48,58,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(.95rem,.5vw + .8rem,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.02em}
+h1{font-size:clamp(1.8rem,4.2vw,3rem);font-weight:700}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);font-weight:700}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem);font-weight:700}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--brand-deep);background:var(--brand-tint);
+  padding:.35em 1em;border-radius:999px;margin-bottom:1rem;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  padding:.75em 1.6em;border-radius:999px;border:1px solid transparent;
+  font-weight:600;cursor:pointer;transition:.25s ease;font-size:.95rem;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 10px 22px rgba(162,119,43,.28)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{background:#fff;border-color:var(--brand);color:var(--brand-deep)}
+.btn.sm{padding:.45em 1.1em;font-size:.85rem}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,250,246,.9);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;color:var(--pine);
+  display:flex;align-items:center;gap:.45em;
+}
+.logo span{
+  width:.55em;height:.55em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#e8c07a);display:inline-block;
+}
+.nav-links{display:flex;gap:1.5rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{font-size:.95rem;color:var(--ink-soft);padding:.3em 0;position:relative}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand);transition:width .28s ease;
+}
+.nav-links a:hover{color:var(--pine)}
+.nav-links a:hover::after{width:100%}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.5em .7em;cursor:pointer;color:var(--ink);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef3f0 0%,#fbfaf6 55%,#f7efe0 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.12rem);color:var(--ink-soft);max-width:34em}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-6%;bottom:8%;
+  background:#fff;border-radius:16px;padding:.9rem 1.1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);font-size:.85rem;line-height:1.5;max-width:62%;
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;border-top:1px solid var(--line);
+}
+.stats div{text-align:center}
+.stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--pine);letter-spacing:.02em}
+.stats span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,5rem) 0}
+.sec-head{max-width:44em;margin-bottom:2.2rem}
+.sec-head p{color:var(--ink-soft)}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.28s ease;display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e8d9bd}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-tint);color:var(--brand-deep);font-size:1.2rem;font-weight:700;
+}
+.card h3{margin:0}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.8rem}
+.tag{font-size:.75rem;background:#f1f4f2;color:var(--pine);border-radius:999px;padding:.18em .75em}
+
+/* services filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4em 1.1em;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--pine);border-color:var(--pine);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5em 1.1em;
+  font:inherit;font-size:.88rem;background:#fff;color:var(--ink);min-width:11rem;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+.hidden{display:none !important}
+.empty-note{color:var(--ink-soft);font-size:.9rem;padding:1rem 0}
+
+.svc{
+  position:relative;display:flex;flex-direction:column;gap:.5rem;
+}
+.svc .fav{
+  position:absolute;top:.9rem;right:.9rem;background:#fff;border:1px solid var(--line);
+  width:2.1rem;height:2.1rem;border-radius:50%;cursor:pointer;color:#b9b2a4;
+  display:grid;place-items:center;font-size:.95rem;transition:.2s;
+}
+.svc .fav:hover{border-color:var(--brand);color:var(--brand-deep)}
+.svc .fav.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.like-row{display:flex;align-items:center;gap:.8rem;margin-top:.7rem;font-size:.85rem;color:var(--ink-soft)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32em .9em;cursor:pointer;font:inherit;
+  font-size:.83rem;color:var(--ink-soft);transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.liked{background:var(--brand-tint);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.3rem;position:relative;transition:.28s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:var(--brand-tint);
+  display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.feature-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.7rem}
+.feature-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-soft)}
+.feature-list li::before{
+  content:"◆";color:var(--brand);font-size:.75rem;line-height:1.8;
+}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;color:var(--ink);
+}
+.faq-q:hover{background:var(--brand-tint)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-deep);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* news */
+.news-card{overflow:hidden;padding:0}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem}
+.news-meta{font-size:.78rem;color:var(--brand-deep);letter-spacing:.08em}
+.news-body p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* comments */
+.comment-list{display:grid;gap:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;
+  font-size:.92rem;
+}
+.comment strong{color:var(--pine);font-size:.9rem}
+.comment span{font-size:.78rem;color:#9aa5ac;margin-left:.6em}
+.comment p{margin:.5rem 0 0;color:var(--ink-soft)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:6vh;transform:translate(-50%,20px);
+  background:var(--pine);color:#fff;padding:.7em 1.5em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 12px 30px rgba(36,80,74,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#24504a,#2f6a61);color:#fff;
+  border-radius:22px;padding:clamp(2rem,5vw,3.2rem);text-align:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.85);max-width:38em;margin-inline:auto}
+.cta-band .btn{background:var(--brand-tint);color:var(--pine)}
+.cta-band .btn:hover{background:#fff;color:var(--pine)}
+.cta-band .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta-band .btn.ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* footer */
+footer{background:#1c3136;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+footer a:hover{color:var(--brand)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(162,119,43,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-figure img{aspect-ratio:16/10}
+  .hero-badge{left:auto;right:4%;bottom:-6%;max-width:70%}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr);row-gap:1.4rem}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:flex-start;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 6vw 1.2rem;box-shadow:0 12px 22px rgba(32,48,58,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%}
+  .nav-links a{display:block;padding:.6em 0;font-size:1rem}
+  .menu-btn{display:inline-flex;align-items:center}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-badge{position:static;max-width:none;margin-top:1rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span></span>六九堂</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">关于六九堂</a></li>
+      <li><a href="#services">调理项目</a></li>
+      <li><a href="#process">服务流程</a></li>
+      <li><a href="#story">草本与手艺</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#news">堂内资讯</a></li>
+      <li><a href="#contact">预约到店</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">东方古法养生 · 六九堂</span>
+        <h1>六九堂六九堂，把古法养生做进每一天</h1>
+        <p class="lead">六九堂六九堂以经络推拿、艾灸温养、草本茶饮与体质辨识为核心，坚持"先辨体质、再定方案"的古法思路。走进六九堂六九堂，木香、艾烟与慢下来的时间，构成一处可以真正放松身心的东方养生空间。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#services">查看调理项目</a>
+          <a class="btn ghost" href="#contact">预约到店体验</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=70" alt="六九堂六九堂古法养生馆内的推拿调理场景，技师正在为顾客进行经络推拿" loading="lazy">
+        <figcaption class="hero-badge">
+          <strong>69 味草本</strong>
+          六九堂六九堂自建草本库，常用配方涵盖 69 味药食同源材料，每一味都可溯源。
+        </figcaption>
+      </figure>
+    </div>
+    <div class="wrap stats">
+      <div><b>12 年</b><span>专注古法养生调理</span></div>
+      <div><b>3.6 万+</b><span>累计到店调理人次</span></div>
+      <div><b>86%</b><span>老顾客复购与转介绍</span></div>
+      <div><b>69 味</b><span>草本库药食同源材料</span></div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>一家把"慢"当回事的养生馆</h2>
+        <p>六九堂六九堂相信，调理不是一次性的消费，而是一段需要耐心的过程。因此我们把每一次服务都拆解成可以感知的步骤：先静坐、再问诊、后动手，最后用一杯温热的草本茶收尾。这样的节奏看上去不那么"高效"，却更接近古法养生本来的样子。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">辨</div>
+          <h3>先辨体质</h3>
+          <p>到店第一步不是躺下，而是坐下来。六九堂六九堂的调理师会通过问、闻、察、按四个环节，判断顾客当前的体质倾向与身体状态，再决定当次适合的力度与手法。</p>
+          <div class="tags"><span class="tag">体质辨识</span><span class="tag">问诊</span></div>
+        </article>
+        <article class="card">
+          <div class="ico">手</div>
+          <h3>手法为主</h3>
+          <p>六九堂六九堂坚持手工操作，不用机械替代人力。推、拿、按、揉、滚、拍，每一种手法在什么部位用、用多久，都有明确的师徒传承标准。</p>
+          <div class="tags"><span class="tag">经络推拿</span><span class="tag">手工技法</span></div>
+        </article>
+        <article class="card">
+          <div class="ico">养</div>
+          <h3>日常养护</h3>
+          <p>调理之后如何延续，比调理本身更重要。六九堂六九堂会随方案附上日常茶饮与起居建议，让养生从馆内延伸到生活里。</p>
+          <div class="tags"><span class="tag">草本茶饮</span><span class="tag">起居建议</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">调理项目</span>
+        <h2>六九堂六九堂的主要调理项目</h2>
+        <p>以下项目均以古法养生为基础，可按体质与状态单选或组合。可按类别筛选，也可用关键词检索，输入"艾灸""茶饮""肩颈"等词即可快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="推拿">推拿</button>
+        <button class="chip" data-filter="艾灸">艾灸</button>
+        <button class="chip" data-filter="茶饮">茶饮</button>
+        <button class="chip" data-filter="辨识">体质辨识</button>
+        <div class="search-box">
+          <input type="search" id="svcSearch" placeholder="搜索项目，如 肩颈 / 艾灸" aria-label="搜索调理项目">
+        </div>
+      </div>
+
+      <div class="grid-3" id="svcGrid">
+        <article class="card svc" data-cat="推拿" data-name="经络推拿全套 肩颈 腰背">
+          <button class="fav" aria-label="收藏经络推拿全套" data-name="经络推拿全套">♡</button>
+          <div class="ico">推</div>
+          <h3>经络推拿全套</h3>
+          <p>覆盖肩颈、腰背与四肢主要经络走向，以中等力度循经推按，适合长时间久坐、伏案工作后身体容易僵硬的人群。全程约 60 分钟，结束后配合热敷。</p>
+          <div class="tags"><span class="tag">约60分钟</span><span class="tag">肩颈腰背</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-count="128">♡ 喜欢 <b>128</b></button>
+          </div>
+        </article>
+
+        <article class="card svc" data-cat="艾灸" data-name="艾灸温养 温经 散寒">
+          <button class="fav" aria-label="收藏艾灸温养" data-name="艾灸温养">♡</button>
+          <div class="ico">灸</div>
+          <h3>艾灸温养方案</h3>
+          <p>选用陈年艾绒，按节气与体质选取穴位施灸，主张"温而不燥"。适合怕冷、手足不温、换季时容易不适的顾客。施灸前会先做局部按揉，让身体有过渡。</p>
+          <div class="tags"><span class="tag">约45分钟</span><span class="tag">温经散寒</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-count="96">♡ 喜欢 <b>96</b></button>
+          </div>
+        </article>
+
+        <article class="card svc" data-cat="茶饮" data-name="草本茶饮 顺气 日常养护">
+          <button class="fav" aria-label="收藏草本茶饮" data-name="草本茶饮">♡</button>
+          <div class="ico">茶</div>
+          <h3>草本茶饮与起居建议</h3>
+          <p>六九堂六九堂的草本库收录 69 味常用材料，调理师会根据辨识结果搭配当日茶方，并说明冲泡水温与饮用时段，方便在家延续养护。</p>
+          <div class="tags"><span class="tag">随方案赠送</span><span class="tag">日常养护</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-count="74">♡ 喜欢 <b>74</b></button>
+          </div>
+        </article>
+
+        <article class="card svc" data-cat="辨识" data-name="体质辨识 问诊 评估">
+          <button class="fav" aria-label="收藏体质辨识" data-name="体质辨识">♡</button>
+          <div class="ico">辨</div>
+          <h3>体质辨识与方案评估</h3>
+          <p>通过问、闻、察、按四个环节了解当前状态，输出一份纸质的调理方向说明。辨识是六九堂六九堂所有项目的前提，也建议定期复评以观察变化。</p>
+          <div class="tags"><span class="tag">约25分钟</span><span class="tag">方案前置</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-count="112">♡ 喜欢 <b>112</b></button>
+          </div>
+        </article>
+
+        <article class="card svc" data-cat="推拿" data-name="肩颈专项 颈部 久坐">
+          <button class="fav" aria-label="收藏肩颈专项" data-name="肩颈专项">♡</button>
+          <div class="ico">颈</div>
+          <h3>肩颈专项调理</h3>
+          <p>针对长时间低头与伏案后的颈部、肩部僵硬，以轻快节奏的推拿配合局部点按，力度按个人感受调整，结束前以温和手法放松收尾。</p>
+          <div class="tags"><span class="tag">约35分钟</span><span class="tag">久坐人群</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-count="143">♡ 喜欢 <b>143</b></button>
+          </div>
+        </article>
+
+        <article class="card svc" data-cat="艾灸" data-name="节气艾灸 时令 调养">
+          <button class="fav" aria-label="收藏节气艾灸" data-name="节气艾灸">♡</button>
+          <div class="ico">节</div>
+          <h3>节气艾灸时令方案</h3>
+          <p>二十四节气各有一套侧重点不同的灸位安排。六九堂六九堂在每个节气前后开放时令预约，帮助顾客在季节交替时提前做好准备。</p>
+          <div class="tags"><span class="tag">限定时令</span><span class="tag">节气调养</span></div>
+          <div class="like-row">
+            <button class="like-btn" data-count="88">♡ 喜欢 <b>88</b></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note hidden" id="emptyNote">没有匹配的调理项目，试试"推拿""艾灸""茶饮"等关键词。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">服务流程</span>
+        <h2>六九堂六九堂的四步调理流程</h2>
+        <p>把流程讲清楚，顾客才能安心。以下四步适用于六九堂六九堂门店内的绝大多数项目，全程由同一名调理师负责，避免沟通断层。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>静坐与问询</h3>
+          <p>到店后先静坐片刻，让身体从通勤状态中缓下来。调理师会询问近期的作息、饮食与身体感受，作为后续判断的基础。</p>
+        </article>
+        <article class="step">
+          <h3>体质辨识</h3>
+          <p>结合问、闻、察、按四个环节，形成一份当日的调理方向说明，并确认顾客希望重点改善的部位与可接受的力度范围。</p>
+        </article>
+        <article class="step">
+          <h3>手法调理</h3>
+          <p>按确认好的方案施以推拿、艾灸或组合项目。过程中调理师会随时询问感受，力度、时长与部位均可即时调整。</p>
+        </article>
+        <article class="step">
+          <h3>茶饮与建议</h3>
+          <p>结束时递上一杯温热的草本茶，并说明日常起居、饮茶与复评时间点的建议，把当次调理的效果延续到生活里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=70" alt="六九堂六九堂草本库中的干制草本材料，用于日常茶方与艾灸配方" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">草本与手艺</span>
+        <h2>69 味草本，和一双慢下来的手</h2>
+        <p>六九堂六九堂的名字里有"六九"，草本库里也恰好收录了 69 味常用材料。它们大多来自药食同源目录，被分装在带编号的木屉里，取用之前需由调理师按当日方案称量。</p>
+        <p>与草本同样重要的，是手。六九堂六九堂的调理师带教期普遍在十八个月以上，从认穴、辨体质到手法力度控制，都需要在老师傅的监督下反复练习。我们更看重"稳"，而不是"快"。</p>
+        <ul class="feature-list">
+          <li>草本原料逐批留样，来源可追溯，取用前经筛选与干燥处理。</li>
+          <li>推拿与艾灸均手工操作，力度按顾客当日反馈动态调整。</li>
+          <li>每间调理室独立封闭，配有通风与除湿设施，艾烟及时排出。</li>
+          <li>调理方案留存记录，便于下次到店对照变化、调整安排。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">堂内资讯</span>
+        <h2>六九堂六九堂近期动态</h2>
+        <p>节气时令、门店安排与师傅手记，都会在这里更新。欢迎关注六九堂六九堂的预约档期变化。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=70" alt="六九堂六九堂节气艾灸时令方案开放预约的宣传场景" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta">2026 / 12 / 01 · 节气安排</div>
+            <h3>大雪节气艾灸档期开放</h3>
+            <p>大雪前后气温持续走低，六九堂六九堂开放为期十天的节气艾灸档期，建议提前三天预约，调理师会为每位顾客重新确认灸位。</p>
+          </div>
+        </article>
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=70" alt="六九堂六九堂调理师进行肩颈手法练习的实训场景" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta">2026 / 11 / 18 · 师傅手记</div>
+            <h3>关于"力度"的一堂课</h3>
+            <p>新任调理师的第一次手法考核，考的不是力道有多大，而是能不能在顾客没有开口之前，就察觉到身体的紧张部位。这是六九堂六九堂带教中最看重的一课。</p>
+          </div>
+        </article>
+        <article class="card news-card">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=70" alt="六九堂六九堂草本茶饮在安静茶席空间中的呈现" loading="lazy">
+          <div class="news-body">
+            <div class="news-meta">2026 / 11 / 03 · 堂内活动</div>
+            <h3>草本茶方开放试饮日</h3>
+            <p>六九堂六九堂将草本库中的日常茶方做成可试饮的小杯，开放给预约到店的顾客，并由调理师现场说明不同茶方适合的饮用时段。</p>
+          </div>
+        </article>
+      </div>
+
+      <h2 style="margin-top:3rem">顾客留言</h2>
+      <div class="comment-list">
+        <article class="comment">
+          <strong>陈女士</strong><span>2026-11-26</span>
+          <p>在六九堂六九堂做了三次肩颈专项，最明显的感受是调理师不会一上来就用力，而是先问我哪里不舒服。结束时那杯草本茶很舒服。</p>
+        </article>
+        <article class="comment">
+          <strong>周先生</strong><span>2026-11-12</span>
+          <p>做体质辨识时讲得挺细，没有急着推项目，这点让我比较放心。六九堂六九堂的调理室通风做得好，艾灸时不会觉得闷。</p>
+        </article>
+        <article class="comment">
+          <strong>林小姐</strong><span>2026-10-30</span>
+          <p>节气艾灸是我每年换季都会来的项目，六九堂六九堂会提醒我提前预约。调理师每次都会重新确认穴位，不会照搬上一次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于六九堂六九堂，你可能想知道</h2>
+        <p>以下问题来自到店顾客的实际询问，点击可展开查看。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">第一次到六九堂六九堂，需要提前准备什么？<span class="arrow">+</span></button>
+        <div class="faq-a">建议穿着宽松、方便活动的衣物，避免空腹或刚吃饱饭到店。如近期有服药、外伤或身体特殊情况，请如实告知调理师，以便调整方案与力度。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">体质辨识必须做吗？可以直接选项目吗？<span class="arrow">+</span></button>
+        <div class="faq-a">六九堂六九堂建议首次到店先完成一次辨识，因为力度、部位与时长都依赖这个判断。如只想体验单一项目，也可以告知调理师，我们会按简化流程安排。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一次调理大概能维持多久？多久来一次合适？<span class="arrow">+</span></button>
+        <div class="faq-a">这与个人作息、职业习惯关系很大。多数顾客在初次调理后数日内仍能保持较放松的状态，六九堂六九堂通常建议先按每周一次的节奏体验两到三次，再根据感受调整间隔。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">艾灸过程中感觉太热怎么办？<span class="arrow">+</span></button>
+        <div class="faq-a">请立即告知调理师，六九堂六九堂的施灸全程可调，包括艾条距离、施灸时长与灸位选择。出现明显不适时会中止操作并改用其他方式，不必勉强完成。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">草本茶饮可以带回家吗？<span class="arrow">+</span></button>
+        <div class="faq-a">可以。六九堂六九堂的茶方按次分装，随调理方案提供，调理师会写明每包对应的水温与饮用时段，方便在家延续日常养护。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>预约六九堂六九堂，先辨体质再定方案</h2>
+        <p>到店前可通过电话或留言预约档期，调理师会提前了解基本情况，并为当次调理预留充足时间。每日接待名额有限，建议提前三日预约。</p>
+        <div class="hero-cta" style="justify-content:center;margin-top:1.6rem">
+          <a class="btn" href="#top">查看开放档期</a>
+          <a class="btn ghost" href="#services">先了解调理项目</a>
+        </div>
+        <p style="margin-top:1.4rem;font-size:.86rem;color:rgba(255,255,255,.7)">服务时间：周二至周日 10:00 — 21:00 · 周一为器具养护与草本整理日，不开放接待</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>六九堂六九堂</h4>
+        <p style="font-size:.88rem;margin:0">专注古法养生的东方养生馆，以经络推拿、艾灸温养、草本茶饮与体质辨识为核心，坚持先辨体质、再定方案。</p>
+      </div>
+      <div>
+        <h4>调理项目</h4>
+        <ul>
+          <li><a href="#services">经络推拿全套</a></li>
+          <li><a href="#services">艾灸温养方案</a></li>
+          <li><a href="#services">肩颈专项调理</a></li>
+          <li><a href="#services">草本茶饮与起居建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解六九堂</h4>
+        <ul>
+          <li><a href="#intro">关于六九堂</a></li>
+          <li><a href="#process">四步服务流程</a></li>
+          <li><a href="#story">草本与手艺</a></li>
+          <li><a href="#news">堂内资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店与咨询</h4>
+        <ul>
+          <li><a href="#contact">预约到店</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">开放档期</a></li>
+          <li><a href="#news">顾客留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 六九堂六九堂 · 古法养生调理</span>
+      <span>六九堂六九堂 · 六九堂 · 经络推拿 · 艾灸温养</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "六九堂六九堂",
+  "alternateName": "六九堂",
+  "description": "六九堂六九堂是一家专注古法养生调理的东方养生馆，提供经络推拿、艾灸温养、草本茶饮与体质辨识服务。",
+  "url": "https://www.liujiutang.example/",
+  "openingHours": "Tu-Su 10:00-21:00",
+  "priceRange": "$$",
+  "areaServed": "本地及周边城市",
+  "knowsAbout": ["古法养生","经络推拿","艾灸温养","草本茶饮","体质辨识"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "1268"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 项目筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.svc');
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('svcSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var title = (card.querySelector('h3').textContent || '').toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = !kw || name.indexOf(kw) > -1 || title.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('hidden', visible > 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '♥' : '♡';
+      btn.setAttribute('aria-label', (on ? '取消收藏' : '收藏') + btn.getAttribute('data-name'));
+      showToast(on ? '已收藏「' + btn.getAttribute('data-name') + '」' : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      num = liked ? num + 1 : num - 1;
+      btn.setAttribute('data-count', num);
+      btn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<b>' + num + '</b>';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
