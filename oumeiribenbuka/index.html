@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美日本不卡一三视频在线_高清流畅播放指南_跨区片源与设备适配</title>
+<meta name="description" content="欧美日本不卡一三视频在线品牌站，介绍高清影视片源播放体验、跨区内容分类、网络与设备适配要点，帮助观众顺畅观看欧美与日本影视内容。">
+<meta name="keywords" content="欧美日本不卡一三视频在线,高清播放,跨区片源,影视内容,在线观看">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="欧美日本不卡一三视频在线_高清流畅播放指南_跨区片源与设备适配">
+<meta property="og:description" content="欧美与日本影视内容的顺畅播放体验，覆盖片源分类、网络适配与设备建议。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f3a5f;
+    --brand-2:#2f6f8f;
+    --accent:#d98a2b;
+    --accent-soft:#f6e7d2;
+    --ink:#1b2430;
+    --ink-2:#45536a;
+    --line:#dfe5ee;
+    --bg:#f4f7fb;
+    --bg-2:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(20,40,70,.08);
+    --shadow-lg:0 16px 40px rgba(20,40,70,.14);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.02vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{color:var(--accent)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+  h1{font-size:clamp(1.6rem,3.4vw,2.7rem)}
+  h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.6vw,1.28rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.7em 1.1em;z-index:999;border-radius:8px}
+  .skip:focus{left:12px;top:12px}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:clamp(.92rem,1.5vw,1.12rem);
+    color:var(--brand);letter-spacing:.02em;
+    padding:.35em .7em;border-radius:10px;
+    background:linear-gradient(135deg,rgba(47,111,143,.12),rgba(217,138,43,.14));
+    white-space:nowrap;flex-shrink:0;
+  }
+  .logo:hover{color:var(--brand)}
+  nav.main{flex:1}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.45em .7em;border-radius:8px;
+    color:var(--ink-2);font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--accent-soft);color:var(--brand)}
+  .nav-actions{display:flex;align-items:center;gap:.5rem}
+  .btn{
+    font:inherit;font-weight:600;font-size:.9rem;
+    border:1px solid transparent;border-radius:10px;
+    padding:.55em 1.05em;cursor:pointer;
+    background:var(--brand);color:#fff;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn:hover{background:#18304f;transform:translateY(-1px);box-shadow:var(--shadow)}
+  .btn:active{transform:translateY(0)}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--line)}
+  .btn.ghost:hover{background:var(--bg);border-color:var(--brand-2)}
+  .burger{
+    display:none;background:transparent;border:1px solid var(--line);
+    border-radius:10px;padding:.45em .6em;cursor:pointer;color:var(--brand);
+  }
+  .burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;border-radius:2px;transition:.2s}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(1000px 420px at 82% -8%,rgba(217,138,43,.35),transparent 60%),
+      linear-gradient(120deg,#16304f 0%,#1f3a5f 46%,#2f6f8f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:100% 44px;pointer-events:none;opacity:.5;
+  }
+  .hero-grid{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;
+    padding:clamp(2.2rem,5vw,4.2rem) 0;
+  }
+  .hero h1{color:#fff}
+  .hero p{color:#d3e2ef;max-width:52ch}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.5em;
+    font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#ffd9a8;border:1px solid rgba(255,217,168,.4);
+    padding:.3em .9em;border-radius:999px;margin-bottom:1.1rem;
+  }
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.4rem}
+  .hero-stats div{min-width:96px}
+  .hero-stats strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff}
+  .hero-stats small{color:#a9c4da;font-size:.82rem}
+  .hero-card{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+    border-radius:18px;padding:.8rem;backdrop-filter:blur(6px);
+    box-shadow:var(--shadow-lg);
+  }
+  .hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.7rem .5rem .2rem;font-size:.86rem;color:#e6eff7}
+  .pill{background:rgba(217,138,43,.9);color:#231a0c;font-weight:700;padding:.18em .7em;border-radius:999px;font-size:.76rem}
+
+  /* ---------- Sections ---------- */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .sec-head{max-width:62ch;margin-bottom:1.8rem}
+  .sec-head .tag{
+    display:inline-block;font-size:.78rem;letter-spacing:.12em;font-weight:700;
+    color:var(--brand-2);background:rgba(47,111,143,.1);
+    padding:.25em .8em;border-radius:999px;margin-bottom:.7rem;
+  }
+  .alt{background:var(--bg-2);border-block:1px solid var(--line)}
+
+  /* cards grid */
+  .grid{display:grid;gap:1.1rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .card{
+    background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6d6e8}
+  .card h3{margin-bottom:.4em;color:var(--brand)}
+  .card p{font-size:.94rem;margin-bottom:0}
+  .card .num{
+    font-size:.78rem;font-weight:800;color:var(--accent);
+    letter-spacing:.1em;display:block;margin-bottom:.5rem;
+  }
+  .feature-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+  .feature-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+  .feature-img:hover img{transform:scale(1.04)}
+
+  /* filter */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+  .chip{
+    font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42em 1em;border-radius:999px;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+  .search-box input{
+    flex:1 1 240px;font:inherit;padding:.6em .9em;border-radius:10px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand-2)}
+  .result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em}
+  .no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--ink-2)}
+  .no-result.show{display:block}
+
+  /* list items */
+  .item{
+    display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+    padding:1rem;border:1px solid var(--line);border-radius:12px;background:#fff;
+    margin-bottom:.8rem;transition:box-shadow .2s,transform .2s;
+  }
+  .item:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+  .item img{width:96px;height:64px;object-fit:cover;border-radius:8px}
+  .item h3{font-size:1rem;margin:0 0 .2em}
+  .item p{font-size:.86rem;margin:0}
+  .item .meta{font-size:.78rem;color:var(--ink-2);white-space:nowrap}
+  .hidden{display:none !important}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+  .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem}
+  .step::before{
+    counter-increment:s;content:counter(s,decimal-leading-zero);
+    font-weight:800;font-size:1.35rem;color:var(--accent);
+    display:block;margin-bottom:.4rem;
+  }
+  .step h3{font-size:1.02rem}
+  .step p{font-size:.9rem;margin:0}
+
+  /* likes / actions */
+  .actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+  .act{
+    display:inline-flex;align-items:center;gap:.45em;
+    font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.5em 1em;border-radius:999px;transition:.2s;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--bg)}
+  .act.on{background:var(--accent-soft);border-color:var(--accent);color:#8a5210}
+  .act.on svg{fill:var(--accent)}
+  .act svg{width:16px;height:16px;fill:currentColor;transition:.2s}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;font:inherit;font-weight:600;cursor:pointer;
+    background:transparent;border:0;padding:1rem 1.1rem;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q .ico{flex-shrink:0;transition:transform .25s;color:var(--accent);font-weight:800}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+  .faq-a p{font-size:.93rem;margin:.2rem 0 1rem}
+  .faq-a.open{max-height:340px}
+
+  /* newsletter / cta */
+  .cta{
+    background:linear-gradient(120deg,#1f3a5f,#2f6f8f 70%,#3c86a4);
+    color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#d6e5f0;margin-bottom:0}
+  .cta form{display:flex;gap:.5rem;flex-wrap:wrap}
+  .cta input{
+    flex:1 1 160px;font:inherit;padding:.65em .9em;border-radius:10px;
+    border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);color:#fff;
+  }
+  .cta input::placeholder{color:#c9dcec}
+  .cta .btn{background:var(--accent);color:#2a1c08}
+  .cta .btn:hover{background:#e59a3f}
+
+  /* footer */
+  footer.site{background:#14283f;color:#c2d3e3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.9rem}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin-bottom:.45rem}
+  footer.site a{color:#a9c4da}
+  footer.site a:hover{color:#ffd9a8}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa9c0;font-size:.82rem;
+  }
+  .disclaimer{font-size:.8rem;color:#8fa9c0;margin-top:.6rem}
+
+  /* toast + modal + top */
+  #toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#1b2430;color:#fff;padding:.7em 1.2em;border-radius:10px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+    box-shadow:var(--shadow-lg);max-width:86vw;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(14,26,42,.55);display:none;
+    align-items:center;justify-content:center;z-index:180;padding:1rem;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:16px;max-width:520px;width:100%;
+    padding:1.5rem;box-shadow:var(--shadow-lg);position:relative;
+    animation:pop .22s ease;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .modal h3{margin-bottom:.5rem;color:var(--brand)}
+  .modal p{font-size:.92rem}
+  .modal .close{
+    position:absolute;right:.7rem;top:.6rem;background:transparent;border:0;
+    font-size:1.4rem;line-height:1;cursor:pointer;color:var(--ink-2);padding:.2em .45em;border-radius:8px;
+  }
+  .modal .close:hover{background:var(--bg);color:var(--brand)}
+  #toTop{
+    position:fixed;right:18px;bottom:18px;z-index:150;
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand);color:#fff}
+
+  /* quick facts */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center}
+  .fact strong{display:block;font-size:1.4rem;color:var(--brand)}
+  .fact small{color:var(--ink-2);font-size:.8rem}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .g4,.facts,.steps{grid-template-columns:repeat(2,1fr)}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.1rem}
+    nav.main a{padding:.7em .6em}
+    .burger{display:block}
+    .g3,.g2,.g4,.facts,.steps{grid-template-columns:1fr}
+    .item{grid-template-columns:72px 1fr;gap:.7rem}
+    .item img{width:72px;height:54px}
+    .item .meta{grid-column:2;text-align:left}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:480px){
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{gap:1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">欧美日本不卡一三视频在线</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#library">片源分类</a></li>
+        <li><a href="#smooth">流畅要点</a></li>
+        <li><a href="#device">设备适配</a></li>
+        <li><a href="#insight">观影观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" type="button" data-modal="submit">内容投稿</button>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">欧美 · 日本 · 顺畅播放</span>
+        <h1 id="heroTitle">欧美日本不卡一三视频在线，清晰流畅的观影新入口</h1>
+        <p>想看的片子不在少数，难得的是打开即看、拖动不卡。欧美日本不卡一三视频在线围绕跨区影视内容，把片源整理、清晰度选择与播放稳定性放在同一套体验里，让欧美剧集与日本影像内容在同一块屏幕上自然衔接。</p>
+        <div class="hero-stats">
+          <div><strong>三段式</strong><small>片源分区结构</small></div>
+          <div><strong>多档</strong><small>清晰度自适应</small></div>
+          <div><strong>全天候</strong><small>播放体验维护</small></div>
+        </div>
+        <div class="actions">
+          <button class="act" type="button" id="likeBtn" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.7 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+            <span>推荐 <b id="likeNum">1268</b></span>
+          </button>
+          <button class="act" type="button" id="favBtn" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg>
+            <span id="favText">加入收藏</span>
+          </button>
+          <button class="act" type="button" id="shareBtn">复制链接</button>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" width="900" height="563" alt="影院银幕与观众席，对应欧美与日本视频内容的观影场景" loading="eager">
+        <figcaption class="cap">
+          <span>欧美 · 日本 双区片源同日更新</span>
+          <span class="pill">顺畅</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="alt" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">平台概览</span>
+        <h2 id="introTitle">把“不卡”当作基础体验，而不是附加项</h2>
+        <p>欧美日本不卡一三视频在线的核心并不复杂：让用户少一点等待，多一点看完一整集的机会。围绕这一目标，平台把片源组织、播放调度和终端适配拆成可维护的模块，并用统一的内容标签把欧美影视与日本影像内容放在同一个浏览路径中。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01 / 片源组织</span>
+          <h3>分区清晰，检索直接</h3>
+          <p>欧美与日本两条主线各自建档，按类型、年份、篇幅再做二次细分。用户无需在多层级菜单里反复翻找，直接按标签筛选即可定位想看的内容。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 播放调度</span>
+          <h3>节点与清晰度协同</h3>
+          <p>播放起始阶段优先保证起播速度，稳定后再逐级提升清晰度。网络波动时回退一档，避免长时间缓冲打断整段观看节奏。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 内容维护</span>
+          <h3>信息与片源同步</h3>
+          <p>简介、年份、语言与字幕信息随片源一同维护，减少点开后才发现不符合预期的情况，也便于观众按需组合观看清单。</p>
+        </article>
+      </div>
+
+      <div class="facts" style="margin-top:1.2rem">
+        <div class="fact"><strong>2</strong><small>欧美 / 日本 主分区</small></div>
+        <div class="fact"><strong>6+</strong><small>常用类型标签</small></div>
+        <div class="fact"><strong>3</strong><small>清晰度档位可切换</small></div>
+        <div class="fact"><strong>24h</strong><small>播放状态例行巡检</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">片源分类</span>
+        <h2 id="libTitle">欧美日本不卡一三视频在线片源分类与检索</h2>
+        <p>下面的内容卡片用于演示片源筛选逻辑。可以通过关键词输入或标签按钮快速缩小范围，筛选结果会即时更新，帮助你在欧美与日本两条片源线之间快速定位。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="searchInput" class="skip">搜索片源</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如：欧美、日本、剧集、纪实、动画" autocomplete="off">
+        <button class="btn" type="button" id="clearSearch">重置</button>
+      </div>
+      <div class="filters" role="group" aria-label="片源标签筛选">
+        <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="欧美" aria-pressed="false">欧美</button>
+        <button class="chip" type="button" data-tag="日本" aria-pressed="false">日本</button>
+        <button class="chip" type="button" data-tag="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" type="button" data-tag="纪实" aria-pressed="false">纪实</button>
+        <button class="chip" type="button" data-tag="动画" aria-pressed="false">动画</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前共 8 条片源条目。</p>
+
+      <div id="cardList">
+        <article class="item" data-tags="欧美 剧集" data-key="欧美 剧集 城市 季播">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=240&q=60" alt="欧美剧集场景，城市夜景与人物剪影" loading="lazy" width="240" height="160">
+          <div>
+            <h3>欧美剧集 · 城市夜景线</h3>
+            <p>多季连载结构，适合连续观看；片源提供多档清晰度，起播快，切换稳定。</p>
+          </div>
+          <span class="meta">欧美 / 剧集</span>
+        </article>
+        <article class="item" data-tags="日本 剧集" data-key="日本 剧集 生活 日常">
+          <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=240&q=60" alt="日本街头与车站场景，对应日本剧集片源" loading="lazy" width="240" height="160">
+          <div>
+            <h3>日本剧集 · 日常叙事线</h3>
+            <p>节奏舒缓的生活向内容，单集篇幅适中，适合晚间放松时观看。</p>
+          </div>
+          <span class="meta">日本 / 剧集</span>
+        </article>
+        <article class="item" data-tags="欧美 纪实" data-key="欧美 纪实 自然 影像">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=240&q=60" alt="欧美自然纪实影像，山林与雾气" loading="lazy" width="240" height="160">
+          <div>
+            <h3>欧美纪实 · 自然影像线</h3>
+            <p>画面细节丰富，建议在网络稳定时选择较高清晰度，体验更完整。</p>
+          </div>
+          <span class="meta">欧美 / 纪实</span>
+        </article>
+        <article class="item" data-tags="日本 动画" data-key="日本 动画 动画 长篇">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=240&q=60" alt="日本动画风格视觉画面，色彩鲜明的插画场景" loading="lazy" width="240" height="160">
+          <div>
+            <h3>日本动画 · 长篇连载线</h3>
+            <p>按季度整理更新记录，便于追更；播放页支持记忆上次进度。</p>
+          </div>
+          <span class="meta">日本 / 动画</span>
+        </article>
+        <article class="item" data-tags="欧美 动画" data-key="欧美 动画 家庭 合家欢">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=240&q=60" alt="欧美动画与家庭观影场景，客厅屏幕与灯光" loading="lazy" width="240" height="160">
+          <div>
+            <h3>欧美动画 · 合家欢线</h3>
+            <p>配色明快、对白密度适中，适合多年龄层一起观看。</p>
+          </div>
+          <span class="meta">欧美 / 动画</span>
+        </article>
+        <article class="item" data-tags="日本 纪实" data-key="日本 纪实 美食 工艺">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=240&q=60" alt="日本纪实题材中的餐饮与工艺场景" loading="lazy" width="240" height="160">
+          <div>
+            <h3>日本纪实 · 饮食与工艺线</h3>
+            <p>以细节见长的纪实内容，建议佩戴耳机，环境声更具层次。</p>
+          </div>
+          <span class="meta">日本 / 纪实</span>
+        </article>
+        <article class="item" data-tags="欧美 剧集" data-key="欧美 剧集 悬疑 短季">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=240&q=60" alt="欧美悬疑剧集氛围画面，低照度场景" loading="lazy" width="240" height="160">
+          <div>
+            <h3>欧美剧集 · 悬疑短季线</h3>
+            <p>短季结构，单季集数不多，适合在周末集中看完。</p>
+          </div>
+          <span class="meta">欧美 / 剧集</span>
+        </article>
+        <article class="item" data-tags="日本 剧集" data-key="日本 剧集 都市 情感">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=240&q=60" alt="日本都市夜景，对应都市情感类剧集片源" loading="lazy" width="240" height="160">
+          <div>
+            <h3>日本剧集 · 都市情感线</h3>
+            <p>都市背景与人物关系并重，字幕信息随片源同步维护。</p>
+          </div>
+          <span class="meta">日本 / 剧集</span>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的片源，试着换个关键词，或者点击“全部”查看完整列表。</div>
+    </div>
+  </section>
+
+  <!-- SMOOTH -->
+  <section id="smooth" class="alt" aria-labelledby="smoothTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">流畅要点</span>
+        <h2 id="smoothTitle">欧美日本不卡一三视频在线的顺畅播放，靠这四件事</h2>
+        <p>“不卡”并不是一句口号，而是多个环节同时到位的结果。下面从网络、清晰度、播放器与片源四个维度，说明观看体验通常由哪些因素决定。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>网络前置判断</h3>
+          <p>进入播放页先做一次轻量测速，根据可用带宽给出推荐清晰度，避免起播时就选择超出承载的档位。</p>
+        </div>
+        <div class="step">
+          <h3>清晰度逐级提升</h3>
+          <p>起播使用较低档位尽快出画，缓冲充足后再切换到高清，兼顾等待时间与画面质量。</p>
+        </div>
+        <div class="step">
+          <h3>播放器缓冲策略</h3>
+          <p>拖动进度条时优先补齐目标位置附近的分片，减少“拖一下就转圈”的情况，观看更连贯。</p>
+        </div>
+        <div class="step">
+          <h3>片源质量巡检</h3>
+          <p>对常见片源做例行可用性检查，发现异常及时替换，尽量让观众遇到问题的概率更低。</p>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.4rem">
+        <figure class="feature-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="家庭客厅大屏观影环境，对应欧美日本视频在线观看场景" loading="lazy" width="900" height="563">
+        </figure>
+        <article class="card">
+          <h3>观看前的小建议</h3>
+          <p>如果画面频繁回退清晰度，通常是当前网络在短时间内波动。此时可以暂停十秒等待缓冲，或手动锁定略低一档的清晰度，往往比反复自动切换更顺畅。使用移动数据时，建议先确认流量余量；在公共网络下，尽量避开高峰时段，起播与拖动都会更稳定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVICE -->
+  <section id="device" aria-labelledby="devTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">设备适配</span>
+        <h2 id="devTitle">手机、平板与客厅大屏的适配思路</h2>
+        <p>同一份欧美或日本片源，在不同屏幕上的观看重点并不相同。页面与播放器会根据视口宽度调整信息密度，尽量让操作区在小屏上更易点击，在大屏上更舒展。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>手机端</h3>
+          <p>导航折叠为菜单按钮，片源卡片改为单列排列，关键操作按钮加大点击区域；播放页优先展示画面，进度条与清晰度入口靠下更易触达。</p>
+        </article>
+        <article class="card">
+          <h3>平板端</h3>
+          <p>利用较宽视口呈现两列片源卡片，简介与标签并排显示，减少上下滚动次数，适合半躺姿态下的连续观看。</p>
+        </article>
+        <article class="card">
+          <h3>客厅大屏</h3>
+          <p>画面占比更高，信息区收敛；清晰度默认向高档位倾斜，并放大字幕字号，兼顾远距离观看的可读性。</p>
+        </article>
+      </div>
+      <div class="card" style="margin-top:1.2rem">
+        <h3>关于第三方图片与资源加载</h3>
+        <p>页面中的示意图片来自公开图库，设置了懒加载与固定宽高比，避免加载过程中出现大幅跳动；如遇图片加载缓慢，页面文字内容与筛选功能仍可正常使用，不影响检索片源信息。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" class="alt" aria-labelledby="insTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观影观察</span>
+        <h2 id="insTitle">从片单到习惯：观众更在意什么</h2>
+        <p>整理站内片源浏览与检索的常见路径后，可以看到几个比较稳定的偏好方向。这些观察用于呈现内容组织的思路，帮助你更快找到适合自己的观看节奏。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="num">观察一</span>
+          <h3>先看时长，再看题材</h3>
+          <p>不少观众会先确认单集时长是否适合当次空闲时间，再决定看剧集还是纪实。把篇幅信息放在卡片显眼位置，能明显减少点开后再退出的情况。欧美剧集常见四十到六十分钟，日本剧集与纪实则多在二十到五十分钟之间浮动，混合浏览时尤其需要清晰标注。</p>
+        </article>
+        <article class="card">
+          <span class="num">观察二</span>
+          <h3>画质偏好因内容而异</h3>
+          <p>自然纪实对画质更敏感，观众更愿意为细节等待缓冲；而轻喜剧、日常向内容对流畅度的要求更高，清晰度略低也能接受。基于这一差异，片源的推荐档位也可以按类型做区分，而不是统一使用同一套默认值。</p>
+        </article>
+        <article class="card">
+          <span class="num">观察三</span>
+          <h3>标签比分类更好用</h3>
+          <p>当片源数量上升到一定规模，层级菜单的点击成本会变高。用“欧美 + 剧集 + 悬疑”这样的多标签组合筛选，往往比逐级展开目录更直接，也更符合移动端单手操作的场景。</p>
+        </article>
+        <article class="card">
+          <span class="num">观察四</span>
+          <h3>连续性比数量更重要</h3>
+          <p>长篇连载内容需要稳定的更新节奏与进度记忆。观众对“下一次还能顺利接着看”的期待，往往高于对单次上架数量的期待，这也是片源维护需要长期投入的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于欧美日本不卡一三视频在线的常见疑问</h2>
+        <p>以下问题按浏览与播放两条路径整理，点击问题即可展开对应的说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">播放时出现短暂缓冲，怎么处理？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先确认网络是否稳定，可暂停十秒等待缓冲；若仍反复缓冲，尝试手动切换到略低一档的清晰度。使用无线网络时，靠近路由器或避开高峰时段通常也有帮助。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">欧美与日本片源怎么快速区分？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在片源分类区点击“欧美”或“日本”标签即可只看对应分区；也可以在搜索框输入“日本 动画”这类组合关键词，筛选会即时生效。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">清晰度为什么有时会自动变化？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>播放器会根据当前可用带宽动态调整清晰度，优先保证画面连续。若不希望频繁切换，可以在播放设置中手动固定档位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机上浏览时导航去了哪里？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>视口较窄时，主导航会收起为菜单按钮，点击右上角按钮即可展开，页内锚点在各尺寸下都可以正常跳转。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何提交内容建议？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>点击页面右上方“内容投稿”按钮，在弹出的面板中填写片源名称与建议方向即可；我们会按类型整理并评估可行性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏和推荐状态会保存在哪里？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>收藏与推荐按钮的状态会在当前浏览器中保留，便于下次访问时快速识别自己的偏好标记。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把你常看的类型告诉我们</h2>
+          <p>留下邮箱，我们会定期整理欧美与日本片源的上新方向与播放优化提示，不做无关打扰。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="your@example.com" autocomplete="email" required>
+          <button class="btn" type="submit">订阅提示</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="background:rgba(255,255,255,.1);color:#fff">欧美日本不卡一三视频在线</a>
+        <p style="color:#a9c4da;margin-top:.8rem;font-size:.86rem">关注欧美与日本影视内容的播放体验，把片源整理、清晰度选择与设备适配放在同一套浏览路径里。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#library">片源分类</a></li>
+          <li><a href="#smooth">流畅要点</a></li>
+          <li><a href="#device">设备适配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#library">欧美剧集与纪实</a></li>
+          <li><a href="#library">日本剧集与动画</a></li>
+          <li><a href="#insight">观影偏好观察</a></li>
+          <li><a href="#faq">播放问题答疑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动入口</h3>
+        <ul>
+          <li><a href="#top" id="footFav">收藏本页</a></li>
+          <li><a href="#top" id="footShare">分享链接</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top" data-modal="submit">内容投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 欧美日本不卡一三视频在线 · 内容整理与播放体验说明</span>
+      <span>页面为品牌展示用途，片源信息以实际浏览为准</span>
+    </div>
+    <p class="disclaimer">本站仅提供内容分类与播放体验相关信息，不提供任何存储或上传服务；请在各地区法律法规允许的范围内合理安排观影时间。</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">内容投稿</h3>
+    <p>欢迎补充你希望看到的欧美或日本片源方向。请填写片源名称与需要的标签，我们会按类型整理评估。</p>
+    <form id="submitForm" novalidate>
+      <label for="subName" class="skip">片源名称</label>
+      <input id="subName" name="name" type="text" placeholder="片源名称，例如：日本 都市情感" required
+        style="width:100%;font:inherit;padding:.6em .9em;border-radius:10px;border:1px solid #dfe5ee;margin-bottom:.6rem">
+      <label for="subNote" class="skip">补充说明</label>
+      <textarea id="subNote" name="note" rows="3" placeholder="补充说明，例如希望偏好的清晰度或篇幅"
+        style="width:100%;font:inherit;padding:.6em .9em;border-radius:10px;border:1px solid #dfe5ee;margin-bottom:.8rem;resize:vertical"></textarea>
+      <button class="btn" type="submit">提交建议</button>
+    </form>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "欧美日本不卡一三视频在线",
+  "url": "https://example.com/",
+  "description": "欧美日本不卡一三视频在线品牌站，介绍高清影视片源播放体验、跨区内容分类、网络与设备适配要点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "欧美日本不卡一三视频在线",
+    "description": "关注欧美与日本影视内容的播放体验与片源整理"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- like ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  var likeBase = 1268;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeNum.textContent = liked ? likeBase + 1 : likeBase;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '已记录你的推荐' : '已取消推荐');
+  });
+
+  /* ---------- favorite ---------- */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  function toggleFav(){
+    faved = !faved;
+    favText.textContent = faved ? '已收藏' : '加入收藏';
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    toast(faved ? '已加入收藏' : '已取消收藏');
+  }
+  favBtn.addEventListener('click', toggleFav);
+  document.getElementById('footFav').addEventListener('click', function(e){
+    e.preventDefault();
+    toggleFav();
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- share / copy ---------- */
+  function copyLink(){
+    var url = location.href;
+    function done(){ toast('链接已复制，可分享给朋友'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('footShare').addEventListener('click', function(e){
+    e.preventDefault();
+    copyLink();
+  });
+
+  /* ---------- filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .item'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var tagOK = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var keyOK = q === '' || key.toLowerCase().indexOf(q) !== -1;
+      var show = tagOK && keyOK;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    resultNote.textContent = '当前共 ' + visible + ' 条片源条目' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = '全部';
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', c.getAttribute('data-tag') === '全部' ? 'true' : 'false');
+    });
+    applyFilter();
+    toast('筛选条件已重置');
+  });
+
+  /* ---------- faq ---------- */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* ---------- modal ---------- */
+  var modal = document.getElementById('submitModal');
+  function openModal(){
+    modal.classList.add('show');
+    var first = modal.querySelector('input');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.querySelectorAll('[data-modal="submit"]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal();
+    });
+  });
+  modal.querySelector('.close').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('subName').value.trim();
+    if(!name){ toast('请先填写片源名称'); return; }
+    closeModal();
+    this.reset();
+    toast('建议已提交，感谢你的补充');
+  });
+
+  /* ---------- subscribe ---------- */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    this.reset();
+    toast('订阅成功，后续将收到上新提示');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* initial */
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
